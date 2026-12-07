@@ -1,28 +1,75 @@
-# Amazon-Sales-Analysis-Dashboard
-🔍 Dive into the world of data with my project, where I've meticulously crafted an interactive and insightful dashboard to analyze Amazon sales. 
-    Here are some key highlights:
+<div align="center">
 
-🔄 Connecting Database: Seamless import of data files for a comprehensive view.
+# 📦 Amazon Sales Analysis Dashboard
 
-📊 Tables, Relations & Data Transformation: Mastering Power Query Editor and DAX for robust data analysis.
+### Turning global sales data into clear business insights with Power BI
 
-🧹 Data Cleaning: Ensuring pristine data with effective cleaning techniques.
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge)
 
-🎨 Visualizations Galore: From Pie and Donut charts to Stacked Column and Clustered Bar charts, witness the power of visual representation.
+<img src="Dashboard_image.png" alt="Amazon Sales Analysis Dashboard" width="100%">
 
-🗺️ Geospatial Insight: Utilizing maps to add a geographical dimension to the analysis.
+</div>
 
-📈 Formatting Mastery: Enhancing the report's aesthetics with slicers, cards, and background formatting.
+---
 
-🌐 Power BI Service: Taking the analysis to the cloud by publishing the report to Power BI Service.
+## 🔍 Overview
 
-📊 Export Options: Seamlessly export reports to PPT, PDF, and PBIX for easy sharing.
+An interactive dashboard that explores Amazon's global sales from **2012 to 2015**. Filter by year and see which customers, products, segments and markets drive the business, and which ones lose money.
 
-📌 Live Dashboard Pinning: Keep your dashboard dynamic by pinning it in Power BI.
+## 📊 At a Glance
 
-💬 Engagement Tools: Leverage chat, comment, share, and subscribe features for enhanced collaboration.
+| 💰 Total Sales | 📦 Product Units | 🎯 KPI | 🔁 Returns |
+|:---:|:---:|:---:|:---:|
+| **12.64M** | **3,788** | **178K** | **1,464** |
 
-🔄 Automatic Refresh: Keep your reports up-to-date with automatic refresh functionality.
+## 💡 Key Insights
+
+- 🛒 **Consumers lead the way** with 6.51M in sales (51.48%), followed by Corporate (30.25%) and Home Office (18.27%).
+- 🌏 **Asia Pacific is the largest market** at 4.04M (31.98%), ahead of Europe (26%), USCA (18.7%) and LATAM (17.12%).
+- 🏆 **Canon imageCLASS is the profit star**, earning about 25K.
+- ⚠️ **A Cubify product is the biggest loss-maker**, at about -8.9K.
+- 👤 **Tamara Chand is the most profitable customer**, at about 8.7K.
+
+## 🧭 What's Inside
+
+| Visual | Question it answers |
+|---|---|
+| 🗓️ Year slicer | How did each year perform? |
+| 🔢 KPI cards | What are the headline numbers? |
+| 🥧 Pie chart | Which customer segment buys the most? |
+| 🍩 Donut chart | How are sales split across markets? |
+| 🗺️ Map | Where in the world do sales come from? |
+| 📶 Column chart | Who are the 10 most profitable customers? |
+| 📊 Bar charts | Which 5 products earn the most and lose the most? |
+
+## 🛠️ How It Was Built
+
+1. 🔄 **Connect:** imported the data files.
+2. 🧹 **Clean:** prepared the data in Power Query Editor.
+3. 🔗 **Model:** created tables and relationships, with DAX for analysis.
+4. 🎨 **Visualize:** added charts, maps, slicers, cards and background formatting.
+5. 🌐 **Publish:** shared the report to Power BI Service.
+
+## 🚀 Sharing and Collaboration
+
+- 📤 Export to **PPT**, **PDF** or **PBIX**
+- 📌 Pin visuals to a live dashboard
+- 💬 Chat, comment, share and subscribe
+- ⏱️ Keep reports current with automatic refresh
+
+## 📚 Practice Ready
+
+Use the free data files to sharpen your Power BI skills: load them, rebuild the visuals and try your own ideas.
+
+---
+
+<div align="center">
+
+⭐ **Found this useful? Give the repository a star!** ⭐
+
+</div>
 
 📚 Practice Ready: Access free data files to hone your Power BI skills.
 
